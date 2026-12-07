@@ -1,0 +1,24 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+.ipython/
+.jupyter*/
+
+# Virtual environments & secrets
+.venv/
+venv/
+env/
+.env
+
+# Partial downloads created by fetch_data.py
+*.part
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

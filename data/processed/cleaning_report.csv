@@ -1,0 +1,17 @@
+,count
+rows_in,10000
+duplicates_removed,2
+salary_regex_agrees_with_publisher,9690
+salary_regex_disagrees,16
+salary_text_unparsed,292
+salary_invalid,4
+hourly_postings,2139
+hourly_part_time_like,581
+salary_outliers_flagged,4
+country_missing_before,1545
+country_filled_by_rules,1062
+country_filled_by_gazetteer,103
+country_still_unknown,382
+tech_title_postings,1364
+matched_world_bank,9614
+rows_out,9998
